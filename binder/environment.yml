@@ -8,3 +8,6 @@ dependencies:
   - python=3.13
   - biobb_dna==5.4.0
   - matplotlib
+  # ambertools 26 ships a dangling bin/amber.conda symlink that crashes
+  # `mamba clean` (run by repo2docker); see conda-forge/ambertools-feedstock#193
+  - ambertools<26
